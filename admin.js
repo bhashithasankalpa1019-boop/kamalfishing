@@ -5,7 +5,7 @@
 // =====================================================
 
 // ★★★ මේ 4 පමණක් ඔබේ GitHub තොරතුරු වලට වෙනස් කරන්න ★★★
-const OWNER  = "YOUR-GITHUB-USERNAME";   // ඔබේ GitHub username එක
+const OWNER  = "bhashithasankalpa1019-boop";   // ඔබේ GitHub username එක
 const REPO   = "kamal-fish";             // repository නම
 const BRANCH = "main";                   // බොහෝ විට main
 const FILE   = "prices.json";            // වෙනස් කරන්න එපා
