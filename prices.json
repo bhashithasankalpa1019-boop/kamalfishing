@@ -1,0 +1,14 @@
+{
+  "updated": "2026-12-13",
+  "notice": "",
+  "items": [
+    { "name": "බලයා", "en": "Tuna", "price": 1800, "unit": "kg", "available": true },
+    { "name": "කෙළවල්ලා", "en": "Yellowfin Tuna", "price": 1600, "unit": "kg", "available": true },
+    { "name": "සාලයා", "en": "Sailfish / Spanish Mackerel", "price": 2200, "unit": "kg", "available": true },
+    { "name": "කුම්බලා", "en": "Mullet", "price": 1400, "unit": "kg", "available": true },
+    { "name": "හුරුල්ලා", "en": "Herring", "price": 900, "unit": "kg", "available": true },
+    { "name": "මෝරා", "en": "Shark", "price": 2000, "unit": "kg", "available": false },
+    { "name": "ඉස්සන්", "en": "Prawns", "price": 3200, "unit": "kg", "available": true },
+    { "name": "කකුළුවන්", "en": "Crab", "price": 3000, "unit": "kg", "available": true }
+  ]
+}

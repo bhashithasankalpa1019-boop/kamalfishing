@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="si">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>මිල වෙනස් කරන්න | කමල් Fish</title>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Sinhala:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+  <main class="wrap">
+    <h1>🐟 මිල ගණන් වෙනස් කරන්න</h1>
+    <p><a href="index.html">← වෙබ් අඩවියට යන්න</a></p>
+
+    <!-- පළමු වතාවට: Token එක ඇතුල් කරන්න -->
+    <section class="box" id="loginBox" hidden>
+      <h2>පිවිසෙන්න</h2>
+      <p>GitHub <b>Token</b> එක මෙතන දාන්න (README එකේ කියලා තියෙනවා හදාගන්න විදිහ). මේ ෆෝන්/පරිගණකයේ විතරක් සේව් වෙනවා.</p>
+      <input type="password" id="tokenInput" placeholder="github_pat_...">
+      <button class="primary" id="loginBtn">පිවිසෙන්න</button>
+    </section>
+
+    <!-- මිල සංස්කරණය -->
+    <section class="box" id="editorBox" hidden>
+      <label>දිනය
+        <input type="date" id="dateInput">
+      </label>
+      <label>විශේෂ දැන්වීමක් (අවශ්‍ය නම් පමණි)
+        <input type="text" id="noticeInput" placeholder="උදා: හෙට කඩය වසා ඇත">
+      </label>
+
+      <div class="rows head">
+        <span>මාළුවා (සිංහල)</span><span>English</span><span>මිල (Rs)</span><span>ඒකකය</span><span>තියෙනවාද?</span><span></span>
+      </div>
+      <div id="rows"></div>
+
+      <button id="addBtn">➕ මාළුවෙක් එකතු කරන්න</button>
+      <hr>
+      <button class="primary big" id="saveBtn">💾 සේව් කරන්න</button>
+      <button class="link" id="logoutBtn">Token ඉවත් කරන්න</button>
+    </section>
+
+    <p id="status" class="status"></p>
+  </main>
+  <script src="admin.js"></script>
+</body>
+</html>

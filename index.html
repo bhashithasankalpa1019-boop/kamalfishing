@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="si">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>කමල් Fish | රත්ගම වෙරළ, ගාල්ල</title>
+  <meta name="description" content="ගාල්ල රත්ගම වෙරළෙන් නැවුම් මාළු. අද දවසේ මිල ගණන් බලන්න.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Sinhala:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ========== ඉහළ මෙනුව ========== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="logo">🐟 කමල් <span>Fish</span></a>
+      <button class="menu-btn" id="menuBtn" aria-label="මෙනුව">☰</button>
+      <nav id="nav">
+        <a href="#prices">අද මිල</a>
+        <a href="#about">අප ගැන</a>
+        <a href="#gallery">ඡායාරූප</a>
+        <a href="#video">වීඩියෝ</a>
+        <a href="#contact">අමතන්න</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ========== මුල් පිටුව (Hero) ========== -->
+  <!-- පින්තූරය: images/hero.jpg -->
+  <section class="hero" id="top">
+    <div class="container hero-text">
+      <p class="tag">ගාල්ල • රත්ගම වෙරළ</p>
+      <h1>නැවුම් මාළු,<br>කෙලින්ම වෙරළෙන්</h1>
+      <p>දිනපතා අල්ලන නැවුම්ම මාළු, සාධාරණ මිලට.</p>
+      <div class="btns">
+        <a class="btn" href="#prices">අද මිල බලන්න</a>
+        <a class="btn btn-light" href="tel:+94767950796">📞 අමතන්න</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== අද මිල ගණන් ========== -->
+  <section class="section" id="prices">
+    <div class="container">
+      <h2>අද දවසේ මාළු මිල</h2>
+      <p class="updated" id="updated">මිල ගණන් පූරණය වෙමින්...</p>
+      <p class="notice" id="notice" hidden></p>
+      <div class="price-grid" id="priceGrid"></div>
+      <p class="small">* මිල ගණන් දිනපතා වෙනස් විය හැක. මිලට කලින් අමතා තහවුරු කරගන්න.</p>
+    </div>
+  </section>
+
+  <!-- ========== අප ගැන ========== -->
+  <section class="section alt" id="about">
+    <div class="container two-col">
+      <div>
+        <h2>අප ගැන</h2>
+        <!-- මෙතන ඔබේ කතාව ලියන්න -->
+        <p>කමල් Fish යනු ගාල්ල රත්ගම වෙරළේ පිහිටි මාළු කඩයයි. අපි සෑම දිනකම උදෑසන ධීවරයන්ගෙන් කෙලින්ම මාළු ගෙනැවිත් ඔබට නැවුම්ව ලබා දෙනවා.</p>
+        <ul class="ticks">
+          <li>දිනපතා නැවුම් මාළු</li>
+          <li>සාධාරණ මිල</li>
+          <li>ඔබට අවශ්‍ය විදිහට පිරිසිදු කර කපා දෙනවා</li>
+        </ul>
+      </div>
+      <div class="ph"><img src="images/about.jpg" alt="කමල් Fish කඩය" onerror="this.style.display='none'"></div>
+    </div>
+  </section>
+
+  <!-- ========== ඡායාරූප ========== -->
+  <!-- පින්තූර: images/fish1.jpg ... fish6.jpg -->
+  <section class="section" id="gallery">
+    <div class="container">
+      <h2>අපේ මාළු</h2>
+      <div class="gallery">
+        <div class="ph"><img src="images/fish1.jpg" alt="මාළු 1" onerror="this.style.display='none'"></div>
+        <div class="ph"><img src="images/fish2.jpg" alt="මාළු 2" onerror="this.style.display='none'"></div>
+        <div class="ph"><img src="images/fish3.jpg" alt="මාළු 3" onerror="this.style.display='none'"></div>
+        <div class="ph"><img src="images/fish4.jpg" alt="මාළු 4" onerror="this.style.display='none'"></div>
+        <div class="ph"><img src="images/fish5.jpg" alt="මාළු 5" onerror="this.style.display='none'"></div>
+        <div class="ph"><img src="images/fish6.jpg" alt="මාළු 6" onerror="this.style.display='none'"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== වීඩියෝ ========== -->
+  <!-- වීඩියෝව: videos/shop.mp4 (වීඩියෝ නැත්නම් මේ කොටස ඉබේම නොපෙනී යයි) -->
+  <section class="section alt" id="video">
+    <div class="container">
+      <h2>වීඩියෝ</h2>
+      <video controls preload="metadata" poster="images/hero.jpg" id="shopVideo">
+        <source src="videos/shop.mp4" type="video/mp4">
+      </video>
+    </div>
+  </section>
+
+  <!-- ========== සම්බන්ධ වන්න ========== -->
+  <section class="section" id="contact">
+    <div class="container two-col">
+      <div>
+        <h2>අමතන්න</h2>
+        <p>📍 රත්ගම වෙරළ, ගාල්ල</p>
+        <p>📞 <a href="tel:+94771234567">077 123 4567</a></p>
+        <p>🕕 සෑම දිනකම උදෑසන 6.00 – සවස 6.00</p>
+        <a class="btn" href="https://wa.me/94771234567" target="_blank" rel="noopener">WhatsApp පණිවිඩයක්</a>
+      </div>
+      <iframe class="map" loading="lazy" title="කඩයේ ස්ථානය"
+        src="https://www.google.com/maps?q=Rathgama+Beach+Galle&output=embed"></iframe>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <p>© <span id="year"></span> කමල් Fish • ගාල්ල, ශ්‍රී ලංකාව</p>
+  </footer>
+
+  <a class="wa-float" href="https://wa.me/94771234567" target="_blank" rel="noopener" aria-label="WhatsApp">💬</a>
+
+  <script src="script.js"></script>
+</body>
+</html>
