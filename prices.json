@@ -2,7 +2,7 @@
   "updated": "2026-12-13",
   "notice": "",
   "items": [
-    { "name": "බලයා", "en": "Tuna", "price": 1400, "unit": "kg", "available": true },
+    { "name": "බලයා", "en": "Tuna", "price": 1600, "unit": "kg", "available": true },
     { "name": "කෙළවල්ලා", "en": "Yellowfin Tuna", "price": 1600, "unit": "kg", "available": true },
     { "name": "සාලයා", "en": "Sailfish / Spanish Mackerel", "price": 2200, "unit": "kg", "available": true },
     { "name": "කුම්බලා", "en": "Mullet", "price": 1400, "unit": "kg", "available": true },
